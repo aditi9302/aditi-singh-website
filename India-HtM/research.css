@@ -14,3 +14,15 @@
 @media(min-width:1500px){.hero{padding-bottom:76px}}
 @media(max-width:760px){.hero{padding-bottom:38px}.paper-title-continuation{font-size:29px;margin-top:20px;line-height:1.25}.paper-card-title-continuation{font-size:26px}.paper-download h3{font-size:30px}.asset-stage .stage-caption{min-height:160px}}
 @media(max-width:360px){.paper-title-continuation{font-size:26px}.paper-card-title-continuation{font-size:24px}}
+.motivation-panel{grid-column:1/-1;min-width:0;margin-top:clamp(2rem,5vw,4.5rem);padding:clamp(1.25rem,3.4vw,3.4rem);background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--gold);scroll-margin-top:5rem}
+.motivation-opening{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);align-items:start;gap:clamp(1.5rem,5vw,5rem)}
+.motivation-panel .mini-label{font-size:.875rem;color:#695019}
+.motivation-panel h2,.motivation-panel h3{font-family:var(--serif);font-weight:400;color:var(--ink);text-wrap:balance}
+.motivation-panel h2{margin:.65rem 0 0;font-size:clamp(2rem,3.8vw,3.4rem);line-height:1.08;letter-spacing:-.035em}
+.motivation-panel h3{margin:0 0 .65rem;font-size:clamp(1.35rem,2.3vw,1.8rem);line-height:1.2}
+.motivation-panel p{margin:0;font:1rem/1.62 var(--sans);color:var(--ink);text-align:justify;hyphens:auto}
+.motivation-panel p+p{margin-top:.75rem}
+.motivation-questions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.5rem,5vw,5rem);margin-top:1.65rem;padding-top:1.5rem;border-top:1px solid var(--line)}
+.motivation-panel a{display:inline-block;padding:.6rem 0 .25rem;color:#24594f;font-weight:600;text-decoration:underline;text-underline-offset:.2em}
+.motivation-panel a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media(max-width:760px){.motivation-opening,.motivation-questions{grid-template-columns:1fr;gap:1.15rem}.motivation-panel h2{max-width:22ch}.motivation-panel{scroll-margin-top:4rem}}
